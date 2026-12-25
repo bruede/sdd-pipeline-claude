@@ -1,0 +1,11 @@
+# Python bytecode (spec-tools)
+__pycache__/
+*.pyc
+
+# Local secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Local pipeline retrospective notes (sdd-retro) — never committed
+sdd-retro-backlog.md
